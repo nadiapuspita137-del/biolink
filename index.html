@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mini storefront katalog produk modern.">
+  <title>Storefront | BioLink</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="store-card">
+      <header class="profile">
+        <div class="avatar">BL</div>
+        <button class="share" id="shareBtn" aria-label="Bagikan toko">↗</button>
+        <h1>YOUR STORE</h1>
+        <p>Streetwear pilihan · Simple · Everyday</p>
+        <div class="status"><span></span> Open today · 10:00–22:00</div>
+      </header>
+
+      <div class="hero">
+        <div>
+          <span class="eyebrow">DROP TERBARU</span>
+          <h2>Built for<br>everyday moves.</h2>
+          <p>Temukan koleksi terbaru kami.</p>
+          <a class="hero-btn" href="#products">Lihat koleksi <span>→</span></a>
+        </div>
+        <div class="hero-shape">NEW<br>DROP</div>
+      </div>
+
+      <nav class="categories" aria-label="Kategori produk">
+        <button class="category active" data-category="all">Semua</button>
+        <button class="category" data-category="new">New</button>
+        <button class="category" data-category="best">Best Seller</button>
+        <button class="category" data-category="sale">Sale</button>
+      </nav>
+
+      <section id="products" class="catalog">
+        <div class="section-heading">
+          <h2>Produk pilihan</h2>
+          <span id="count">4 items</span>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="quick-links">
+        <a href="https://wa.me/6280000000000" class="quick-link" target="_blank" rel="noopener">
+          <span class="link-icon">✆</span><span><b>Chat WhatsApp</b><small>Pesan langsung ke kami</small></span><span>↗</span>
+        </a>
+        <a href="#" class="quick-link"><span class="link-icon">◉</span><span><b>Instagram</b><small>@yourstore</small></span><span>↗</span></a>
+        <a href="#" class="quick-link"><span class="link-icon">▶</span><span><b>TikTok</b><small>@yourstore</small></span><span>↗</span></a>
+      </section>
+
+      <footer>© 2026 YOUR STORE · Made for the next move.</footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
